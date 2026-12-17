@@ -1,30 +1,17 @@
-.landing {
-    display: flex;
-    justify-content: space-around;
-    height: 100vh;
+body {
+	margin: 0;
+	padding: 0;
+	background-color: #f0f0f0;
+}
 
+.landing {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
 }
 
 .distortion {
-
-    width: 660px;
-    /* height: 770px; */
-    height: 800px;
-    padding-left: 20px;
-    align-self: flex-end;
-}
-
-.intro {
-    align-self: center;
-    position: relative;
-}
-
-.intro h2 {
-    font-size: 50px;
-    /* font-size: 320%; */
-
-}
-
-.intro p {
-    font-size: 25px;
+	width: 680px;
+	height: 800px;
 }

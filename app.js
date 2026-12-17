@@ -1,13 +1,12 @@
 new hoverEffect({
-    parent: document.querySelector('.distortion'),
-    intensity: 0.2,
-    image1: 'bw1.jpg',
-    image2: 'bw2.jpg',
-    // angle2: Math.PI / 2,
-    // speedOut: 2,
-    displacementImage: './diss.png'
-
-});
+	parent: document.querySelector('.distortion'),
+	intensity: 0.2,
+	image1: 'assets/bw1.jpg',
+	image2: 'assets/bw2.jpg',
+	// angle2: Math.PI / 2,
+	// speedOut: 2,
+	displacementImage: './assets/diss.png'
+})
 
 // https://www.pexels.com/ --сайты с картинками
 
